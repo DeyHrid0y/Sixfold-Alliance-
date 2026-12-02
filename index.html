@@ -118,6 +118,8 @@ ul.cl li{margin:6px 0}
 <label data-i="ln"></label><input id="ap_ln" maxlength="60" autocomplete="family-name">
 <label data-i="fa"></label><input id="ap_fa" maxlength="60">
 <label data-i="mo"></label><input id="ap_mo" maxlength="60">
+<label data-i="dob"></label><input id="ap_dob" type="date" min="1900-01-01" autocomplete="bday">
+<label data-i="nid"></label><input id="ap_nid" type="tel" inputmode="numeric" maxlength="20" autocomplete="off">
 <label data-i="vi"></label><input id="ap_vi" maxlength="80">
 <label data-i="ph"></label><input id="ap_ph" type="tel" maxlength="20" placeholder="01XXXXXXXXX" autocomplete="tel">
 <label data-i="em"></label><input id="ap_em" type="email" maxlength="120" autocomplete="email">
@@ -149,7 +151,7 @@ rules:"সিদ্ধান্তের নিয়ম",dec:"সিদ্ধ�
 pass:"পাসওয়ার্ড",
 logout:"লগআউট",pBal:"ব্যক্তিগত ব্যালেন্স",pPaid:"পরিশোধিত মাস",pPend:"বাকি পেমেন্ট",
 recent:"সাম্প্রতিক লেনদেন",date:"তারিখ",type:"ধরন",amt:"পরিমাণ",st:"অবস্থা",tJoin:"ভর্তি ফি",tMon:"নভেম্বরের চাঁদা",
-forgot:"পাসওয়ার্ড ভুলে গেছেন?",eCfg:"সিস্টেম এখনো সংযুক্ত নয় (Firebase config নেই)।",apply:"সদস্য আবেদন",fn:"প্রথম নাম",ln:"শেষ নাম",fa:"পিতার নাম",mo:"মাতার নাম",vi:"গ্রাম",ph:"ফোন নম্বর",em:"ইমেইল",bk:"বিকাশ নম্বর (ঐচ্ছিক)",submitApp:"আবেদন জমা দিন",apNote:"আবেদন সদস্যদের ভোটে যাবে; নতুন সদস্যের জন্য ৬ জনের সর্বসম্মতি লাগে। অনুমোদন হলে আপনাকে জানানো হবে।",apOk:"আবেদন জমা হয়েছে।",apReq:"ঐচ্ছিক ছাড়া সব ঘর পূরণ করুন।",apPhone:"ফোন নম্বর সঠিক নয় (01XXXXXXXXX)।",apMail:"ইমেইল সঠিক নয়।",apDup:"এই ইমেইল দিয়ে আগেই আবেদন বা অ্যাকাউন্ট আছে।",apErr:"জমা দেওয়া যায়নি, একটু পরে আবার চেষ্টা করুন।",eAuth:"ইমেইল বা পাসওয়ার্ড ভুল।",eInact:"এই অ্যাকাউন্ট সক্রিয় নয়।",eReset:"ইমেইল সঠিক হলে রিসেট লিংক পাঠানো হয়েছে।",eMail:"আগে ইমেইল লিখুন।"},
+forgot:"পাসওয়ার্ড ভুলে গেছেন?",eCfg:"সিস্টেম এখনো সংযুক্ত নয় (Firebase config নেই)।",apply:"সদস্য আবেদন",fn:"প্রথম নাম",ln:"শেষ নাম",fa:"পিতার নাম",mo:"মাতার নাম",dob:"জন্ম তারিখ",nid:"NID নম্বর (জাতীয় পরিচয়পত্র)",apNid:"NID নম্বর ১০, ১৩ বা ১৭ সংখ্যার হতে হবে।",apDob:"সঠিক জন্ম তারিখ দিন।",vi:"গ্রাম",ph:"ফোন নম্বর",em:"ইমেইল",bk:"বিকাশ নম্বর (ঐচ্ছিক)",submitApp:"আবেদন জমা দিন",apNote:"আবেদন সদস্যদের ভোটে যাবে; নতুন সদস্যের জন্য ৬ জনের সর্বসম্মতি লাগে। অনুমোদন হলে আপনাকে জানানো হবে।",apOk:"আবেদন জমা হয়েছে।",apReq:"ঐচ্ছিক ছাড়া সব ঘর পূরণ করুন।",apPhone:"ফোন নম্বর সঠিক নয় (01XXXXXXXXX)।",apMail:"ইমেইল সঠিক নয়।",apDup:"এই ইমেইল দিয়ে আগেই আবেদন বা অ্যাকাউন্ট আছে।",apErr:"জমা দেওয়া যায়নি, একটু পরে আবার চেষ্টা করুন।",eAuth:"ইমেইল বা পাসওয়ার্ড ভুল।",eInact:"এই অ্যাকাউন্ট সক্রিয় নয়।",eReset:"ইমেইল সঠিক হলে রিসেট লিংক পাঠানো হয়েছে।",eMail:"আগে ইমেইল লিখুন।"},
 en:{nHome:"Home",nAbout:"About",nMem:"Members",nAct:"Activities",nFin:"Transparency",nCons:"Constitution",nCont:"Contact",login:"Login",
 motto:"Mutual support • Savings • Shared growth",explore:"Explore more",mlogin:"Member login",
 sMem:"Founder members",sMon:"Monthly contribution",sSplit:"Personal / common fund",sJoin:"Joining fee",
@@ -166,7 +168,7 @@ rules:"Decision rules",dec:"Decision",req:"Required support",d1:"General decisio
 pass:"Password",
 logout:"Logout",pBal:"Personal balance",pPaid:"Paid months",pPend:"Pending payments",
 recent:"Recent transactions",date:"Date",type:"Type",amt:"Amount",st:"Status",tJoin:"Joining fee",tMon:"November contribution",
-forgot:"Forgot password?",eCfg:"The system is not connected yet (Firebase config missing).",apply:"Apply for membership",fn:"First name",ln:"Last name",fa:"Father’s name",mo:"Mother’s name",vi:"Village",ph:"Phone number",em:"Email",bk:"bKash number (optional)",submitApp:"Submit application",apNote:"Applications go to a member vote; new members need all 6 founders to agree. You will be informed of the result.",apOk:"Application submitted.",apReq:"Fill in all fields except the optional one.",apPhone:"Phone number is not valid (01XXXXXXXXX).",apMail:"Email is not valid.",apDup:"An application or account already exists for this email.",apErr:"Could not submit. Please try again shortly.",eAuth:"Wrong email or password.",eInact:"This account is not active.",eReset:"If the email is valid, a reset link has been sent.",eMail:"Enter your email first."}};
+forgot:"Forgot password?",eCfg:"The system is not connected yet (Firebase config missing).",apply:"Apply for membership",fn:"First name",ln:"Last name",fa:"Father’s name",mo:"Mother’s name",dob:"Date of birth",nid:"NID number (national ID)",apNid:"NID number must be 10, 13 or 17 digits.",apDob:"Enter a valid date of birth.",vi:"Village",ph:"Phone number",em:"Email",bk:"bKash number (optional)",submitApp:"Submit application",apNote:"Applications go to a member vote; new members need all 6 founders to agree. You will be informed of the result.",apOk:"Application submitted.",apReq:"Fill in all fields except the optional one.",apPhone:"Phone number is not valid (01XXXXXXXXX).",apMail:"Email is not valid.",apDup:"An application or account already exists for this email.",apErr:"Could not submit. Please try again shortly.",eAuth:"Wrong email or password.",eInact:"This account is not active.",eReset:"If the email is valid, a reset link has been sent.",eMail:"Enter your email first."}};
 var SA={mode:"off",ready:true,user:null},L="bn",$=function(s){return document.querySelector(s)};
 
 function tr(){var d=D[L];document.documentElement.lang=L;
@@ -306,7 +308,7 @@ document.addEventListener("change",function(e){if(e.target.id=="pgsel"){PGSEL=e.
 
 var AS={pending:["অপেক্ষমাণ","Pending"],voting:["ভোট চলছে","Voting"],approved:["অনুমোদিত","Approved"],rejected:["বাতিল","Rejected"],member:["সদস্য হয়েছে","Member created"]};
 A.adminap=async function(){var r=sup(await SA.rows("applications"));
- return '<h2>'+t(["সদস্য আবেদন","Membership applications"])+'</h2>'+tbl([["নাম","Name"],["পিতা","Father"],["মাতা","Mother"],["গ্রাম","Village"],["ফোন","Phone"],"Email","bKash",["অবস্থা","Status"],""],r.map(function(x){return [esc(x.firstName+" "+x.lastName),esc(x.fatherName),esc(x.motherName),esc(x.village),esc(x.phone),esc(x.email),esc(x.bkash||"—"),AS[x.status]||x.status,x.status=="pending"?'<button class="btn s apv" data-id="'+esc(x.id)+'">'+t(["ভোটে তুলুন","To vote"])+'</button> <button class="btn o s apr" style="color:var(--ac)" data-id="'+esc(x.id)+'">✗</button>':(x.status=="approved"?'<button class="btn s apm" data-id="'+esc(x.id)+'">'+t(["সদস্য বানান","Create member"])+'</button>':"")]}))};
+ return '<h2>'+t(["সদস্য আবেদন","Membership applications"])+'</h2>'+tbl([["নাম","Name"],["পিতা","Father"],["মাতা","Mother"],["জন্ম তারিখ","Date of birth"],"NID",["গ্রাম","Village"],["ফোন","Phone"],"Email","bKash",["অবস্থা","Status"],""],r.map(function(x){return [esc(x.firstName+" "+x.lastName),esc(x.fatherName),esc(x.motherName),esc(x.dob||"—"),esc(x.nid||"—"),esc(x.village),esc(x.phone),esc(x.email),esc(x.bkash||"—"),AS[x.status]||x.status,x.status=="pending"?'<button class="btn s apv" data-id="'+esc(x.id)+'">'+t(["ভোটে তুলুন","To vote"])+'</button> <button class="btn o s apr" style="color:var(--ac)" data-id="'+esc(x.id)+'">✗</button>':(x.status=="approved"?'<button class="btn s apm" data-id="'+esc(x.id)+'">'+t(["সদস্য বানান","Create member"])+'</button>':"")]}))};
 
 
 var DUEM=null,DUE=[],PGSEL="about",TRF={step:1,to:"",amt:"",note:""};
@@ -465,13 +467,15 @@ $("#tL").onclick=function(){sw(0)};$("#tA").onclick=function(){sw(1)};
 function sw(a){$("#cLogin").style.display=a?"none":"";$("#cApply").style.display=a?"":"none";$("#tL").className="btn s"+(a?" o":"");$("#tA").className="btn s"+(a?"":" o");$("#tL").style.color=a?"var(--ac)":"";$("#tA").style.color=a?"":"var(--ac)"}
 $("#apgo").onclick=function(){var g=function(x){return $("#ap_"+x).value.trim()},m=$("#apmsg"),d=D[L],
  ph=function(v){v=v.replace(/[০-৯]/g,function(c){return "০১২৩৪৫৬৭৮৯".indexOf(c)}).replace(/[\s-]/g,"");return v.indexOf("+880")==0?"0"+v.slice(4):v.indexOf("880")==0?"0"+v.slice(3):v},
- p={firstName:g("fn"),lastName:g("ln"),fatherName:g("fa"),motherName:g("mo"),village:g("vi"),phone:ph(g("ph")),email:g("em").toLowerCase(),bkash:g("bk")?ph(g("bk")):"",website:g("hp")};
+ p={firstName:g("fn"),lastName:g("ln"),fatherName:g("fa"),motherName:g("mo"),village:g("vi"),phone:ph(g("ph")),email:g("em").toLowerCase(),bkash:g("bk")?ph(g("bk")):"",website:g("hp"),dob:g("dob"),nid:g("nid").replace(/[০-৯]/g,function(c){return "০১২৩৪৫৬৭৮৯".indexOf(c)}).replace(/[\s-]/g,"")};
  m.textContent="";
- if(!p.firstName||!p.lastName||!p.fatherName||!p.motherName||!p.village||!p.phone||!p.email){m.textContent=d.apReq;return}
+ if(!p.firstName||!p.lastName||!p.fatherName||!p.motherName||!p.village||!p.phone||!p.email||!p.dob||!p.nid){m.textContent=d.apReq;return}
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(p.dob)||isNaN(Date.parse(p.dob))||p.dob<"1900-01-01"||p.dob>new Date().toISOString().slice(0,10)){m.textContent=d.apDob;return}
+ if(!/^(\d{10}|\d{13}|\d{17})$/.test(p.nid)){m.textContent=d.apNid;return}
  if(!/^01[3-9][0-9]{8}$/.test(p.phone)||(p.bkash&&!/^01[3-9][0-9]{8}$/.test(p.bkash))){m.textContent=d.apPhone;return}
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(p.email)){m.textContent=d.apMail;return}
  if(SA.mode!="firebase"){m.textContent=d.eCfg;return}
- SA.call("submitApplication",p).then(function(){m.textContent=d.apOk;["fn","ln","fa","mo","vi","ph","em","bk"].forEach(function(k){$("#ap_"+k).value=""})}).catch(function(x){m.textContent=x.message=="DUP"?d.apDup:d.apErr})};
+ SA.call("submitApplication",p).then(function(){m.textContent=d.apOk;["fn","ln","fa","mo","dob","nid","vi","ph","em","bk"].forEach(function(k){$("#ap_"+k).value=""})}).catch(function(x){m.textContent=x.message=="DUP"?d.apDup:d.apErr})};
 $("#mb").onclick=function(e){e.stopPropagation();var o=$("#nav").classList.toggle("open");this.setAttribute("aria-expanded",o)};
 document.addEventListener("click",function(){$("#nav").classList.remove("open")});
 var PG={};
@@ -658,7 +662,7 @@ H.saveMeeting=async d=>{staff();const isNew=!d.id,ref=isNew?doc(collection(db,"m
  if(isNew)notice(b,"সভার নোটিশ / Meeting notice",x.date+" — "+x.title);aud(b,isNew?"MEETING_CREATED":"MEETING_UPDATED",ref.id);await b.commit();return{id:ref.id}};
 H.sendNotice=async d=>{staff();const t=String(d.title||"").trim(),body=String(d.body||"").trim();need(t.length>=3&&t.length<=120,"Title required");const b=writeBatch(db);notice(b,t,body.slice(0,500));aud(b,"NOTICE_SENT","","",t);await b.commit();return{ok:true}};
 H.submitApplication=async d=>{if(d.website)return{ok:true};const s=k=>String(d[k]||"").trim();
- const x={id:s("email").toLowerCase(),firstName:s("firstName"),lastName:s("lastName"),fatherName:s("fatherName"),motherName:s("motherName"),village:s("village"),phone:s("phone"),email:s("email").toLowerCase(),bkash:s("bkash"),status:"pending",createdAt:ts()};
+ const x={id:s("email").toLowerCase(),firstName:s("firstName"),lastName:s("lastName"),fatherName:s("fatherName"),motherName:s("motherName"),village:s("village"),phone:s("phone"),email:s("email").toLowerCase(),bkash:s("bkash"),dob:s("dob"),nid:s("nid"),status:"pending",createdAt:ts()};
  try{await setDoc(D("applications/"+x.id),x)}catch(e){throw new Error("DUP")}return{ok:true}};
 H.reviewApplication=async d=>{staff();const a=(await rows0("applications")).find(x=>x.id===d.id);need(a&&a.status==="pending","Not pending");const b=writeBatch(db);
  if(d.action==="reject"){b.update(D("applications/"+d.id),{status:"rejected",reviewedBy:uid()});aud(b,"APPLICATION_REJECTED",d.id,"pending","rejected")}
@@ -678,7 +682,7 @@ H.createMember=async d=>{adm();let nameEn,nameBn,email,role=["member","treasurer
  b.set(D("users/"+nu),{uid:nu,memberId:id,email,role,status:"active",language:"bn",createdAt:ts()});
  b.set(D("members/"+id),{memberId:id,nameBn,nameEn,joiningDate:new Date().toISOString().slice(0,10),memberType:app?"member":"founder",status:"active"});
  b.set(D("counters/members"),{next:next+1});
- if(app){b.set(D("members/"+id+"/private/application"),{fatherName:app.fatherName,motherName:app.motherName,village:app.village,phone:app.phone,bkash:app.bkash,email});b.set(D("members/"+id+"/private/profile"),{phone:app.phone});b.update(D("applications/"+app.id),{status:"member",memberId:id})}
+ if(app){b.set(D("members/"+id+"/private/application"),{fatherName:app.fatherName,motherName:app.motherName,village:app.village,phone:app.phone,bkash:app.bkash,email,dob:app.dob||"",nid:app.nid||""});b.set(D("members/"+id+"/private/profile"),{phone:app.phone});b.update(D("applications/"+app.id),{status:"member",memberId:id})}
  aud(b,"MEMBER_CREATED",id,"",role);await b.commit();return{memberId:id,email,tempPassword:temp,count:ms.filter(m=>m.status==="active").length+1}};
 SA.call=async(n,d)=>{if(!H[n])throw new Error("Unknown action");try{return await H[n](d||{})}catch(e){throw new Error(e.code==="permission-denied"?"Not allowed (Firestore rules)":e.message)}};
 // ===== লগইন / প্রোফাইল =====
