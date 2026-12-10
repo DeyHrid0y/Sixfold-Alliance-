@@ -510,7 +510,9 @@ import{getFirestore,doc,getDoc,setDoc,collection,query,where,getDocs,writeBatch,
 const cfg={apiKey:"AIzaSyDHl6SNaZ7pLoLG-_MZtn3oZasCJMDm0vM",authDomain:"sixfold-alliance.firebaseapp.com",projectId:"sixfold-alliance",storageBucket:"sixfold-alliance.firebasestorage.app",appId:"1:282472030323:web:7c79acb25942e3780cca06"};
 // ▲▲ মান না বসালে সাইট চালু হবে না ▲▲
 if(!cfg.apiKey.startsWith("YOUR")){
-const app=initializeApp(cfg),auth=getAuth(app),db=getFirestore(app);
+const app=initializeApp(cfg);
+try{const AC=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app-check.js");AC.initializeAppCheck(app,{provider:new AC.ReCaptchaEnterpriseProvider("6LcKNUQuAAAAAHjH5fAdVbZgTI5T0VJFvpAWSQdm"),isTokenAutoRefreshEnabled:true})}catch(e){console.warn("AppCheck:",e&&e.message)}
+const auth=getAuth(app),db=getFirestore(app);
 SA.mode="firebase";SA.ready=false;
 ["about","activities","constitution","contact"].forEach(id=>getDoc(doc(db,"pages/"+id)).then(x=>{if(x.exists()){PG[id]=x.data();if(window.applyPages)applyPages()}}).catch(()=>{}));
 // ===== Lite mode: Cloud Functions ছাড়া। নিয়ম জোর করে Firestore rules (firebase/firestore.rules) =====
