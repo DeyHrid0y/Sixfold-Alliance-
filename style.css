@@ -22,7 +22,6 @@ main{max-width:1000px;margin:auto;padding:20px 16px 50px}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px}
 .stat{text-align:center}.stat b{display:block;font-size:28px;color:var(--ac)}.stat small,.mu{color:var(--mu)}
 h2{margin:26px 0 10px;font-size:24px}h2::after{content:"";display:block;width:44px;height:3px;background:var(--ac2);margin-top:4px;border-radius:2px}
-.av{width:56px;height:56px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-weight:700;font-size:20px;margin:0 auto 8px}
 .mem{text-align:center}
 .wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 10px;border-bottom:1px solid var(--bd);text-align:left;white-space:nowrap}
 input,textarea,select{width:100%;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx);font:inherit;margin:4px 0 12px}
@@ -90,7 +89,7 @@ nav a{color:#cfc8b8;border-radius:10px}nav a.on,nav a:hover{background:rgba(226,
 .stat b{font-family:var(--serif);font-weight:700;font-size:36px;font-variant-numeric:lining-nums;line-height:1.25;background:var(--goldtx);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-family:var(--serif);font-weight:700;font-size:clamp(25px,4.2vw,32px);letter-spacing:.01em;line-height:1.3}
 h2::after{width:52px;height:2px;margin-top:6px;background:var(--gold)}
-.av{background:var(--gold);color:#1b1405}.avf{background:var(--gold)!important;color:#1b1405!important}
+.avf{background:var(--gold)!important;color:#1b1405!important}
 .tabs{gap:8px}
 th{color:var(--mu);font-weight:600}th,td{border-bottom:1px solid var(--bd)}tbody tr:hover td,table tr:hover td{background:rgba(226,192,113,.05)}
 input,textarea,select{background:var(--field);border:1px solid var(--bd);border-radius:12px;transition:border-color .2s,box-shadow .2s}
