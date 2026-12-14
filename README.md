@@ -1,14 +1,25 @@
 # Sixfold Alliance
 
-<p align="center">   <img src="assets/sixfold-alliance-logo.png" alt="Sixfold Alliance Logo" width="280"> </p>
+<p align="center">
+  <img src="assets/sixfold-alliance-logo.png" alt="Sixfold Alliance Logo" width="280">
+</p>
 
 <h3 align="center">Six Friends. One Bond.</h3>
 
-<p align="center">   A platform built on unity, trust, cooperation, and collective growth. </p>
+<p align="center">
+  A platform built on unity, trust, cooperation, and collective growth.
+</p>
 
-<p align="center">   <a href="[https://sixfoldalliance.vercel.app/](https://sixfoldalliance.vercel.app/)"><strong>🌐 Visit Official Website</strong></a>   &nbsp; • &nbsp;   <a href="[https://github.com/DevHrid0y/Sixfold-Alliance-](https://github.com/DevHrid0y/Sixfold-Alliance-)"><strong>GitHub Repository<strong></a> </p>
+<p align="center">
+  <a href="https://sixfoldalliance.vercel.app/"><strong>🌐 Visit Official Website</strong></a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/DevHrid0y/Sixfold-Alliance-"><strong>GitHub Repository</strong></a>
+</p>
 
-<p align="center">   <img src="[https://img.shields.io/badge/Project-Sixfold%20Alliance-145C49?style=for-the-badge](https://img.shields.io/badge/Project-Sixfold%20Alliance-145C49?style=for-the-badge)" alt="Project">   <img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" alt="Status"> </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Sixfold%20Alliance-145C49?style=for-the-badge" alt="Project">
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Status">
+</p>
 
 ---
 
@@ -35,12 +46,31 @@ To build a united and responsible community where members work together, support
 
 ## 🚀 Platform Features
 
-- Member-oriented digital platform.
-- Organized member information.
-- Digital management of alliance activities.
-- Firebase-powered data management.
-- Responsive user interface.
-- Easy access through web browsers.
+### 🌐 Public website
+- Home, About, Activities and Constitution pages
+- Membership application form (reviewed and voted on by members)
+- Fully bilingual interface with a one-tap language switch
+- Responsive design for mobile, tablet and desktop
+
+### 👤 Member portal
+- Dashboard with personal balance and common-fund overview
+- Submit monthly contributions and joining fee (with payment reference)
+- Personal transaction history and downloadable statements (CSV / print to PDF)
+- Voting on proposals, support (loan / donation) requests
+- Meetings, decisions and notifications
+- Organization financial summary and member list *(login only)*
+
+### 🛠️ Admin panel
+- Verify or reject member payments
+- Append-only ledger with correction by **reversal entries** (nothing is silently deleted)
+- Reconciliation check: ledger totals vs. stored balances
+- Expense recording, loan disbursement and repayment tracking
+- Meeting minutes and announcements
+- Membership applications → vote → account creation
+- Audit log of sensitive actions
+
+### 📧 Automation
+- Automatic **email receipt** to the member when a contribution is verified (via EmailJS)
 
 ## 🛠️ Technologies Used
 
@@ -80,9 +110,9 @@ Sixfold-Alliance/
 ## 🌐 Live Website
 
 <p align="center">
-&#x20; <a href="[https://sixfoldalliance.vercel.app/](https://sixfoldalliance.vercel.app/)">
-&#x20;   <strong>[https://sixfoldalliance.vercel.app/](https://sixfoldalliance.vercel.app/)</strong>
-&#x20; </a>
+  <a href="https://sixfoldalliance.vercel.app/">
+    <strong>https://sixfoldalliance.vercel.app/</strong>
+  </a>
 </p>
 
 ## 🔐 Security & Privacy
@@ -93,6 +123,10 @@ Security and privacy are important considerations for Sixfold Alliance.
 - Sensitive credentials must not be committed to the repository.
 - Database access should follow appropriate security policies.
 - Member information should be handled responsibly.
+
+## ⚠️ Disclaimer
+
+This is a community record-keeping tool. It is not an audited financial application. Before using real records, test every workflow with sample data and verify governance settings against the current signed constitution.
 
 ## 🌱 Our Vision
 
@@ -117,9 +151,15 @@ Our goal is to build a stronger community through cooperation, dedication, and a
 ---
 
 <p align="center">
-&#x20; <strong>SIXFOLD ALLIANCE</strong>
-&#x20; <br>
-&#x20; <i>Learn. Grow. Achieve.</i>
-&#x20; <br><br>
-&#x20; Built with unity, driven by trust.
+  <strong>SIXFOLD ALLIANCE</strong>
+  <br>
+  <i>Learn. Grow. Achieve.</i>
+  <br><br>
+  Built with unity, driven by trust.
+</p>
+
+<p align="center">
+  © Sixfold Alliance. All rights reserved.
+  <br>
+  <i>Six Friends. One Bond.</i>
 </p>
