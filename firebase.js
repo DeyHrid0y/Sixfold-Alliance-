@@ -141,7 +141,7 @@ H.saveMeeting=async d=>{staff();const isNew=!d.id,ref=isNew?doc(collection(db,"m
 H.sendNotice=async d=>{staff();const t=String(d.title||"").trim(),body=String(d.body||"").trim();need(t.length>=3&&t.length<=120,"Title required");const b=writeBatch(db);notice(b,t,body.slice(0,500));aud(b,"NOTICE_SENT","","",t);await b.commit();return{ok:true}};
 H.submitApplication=async d=>{if(d.website)return{ok:true};const s=k=>String(d[k]||"").trim();
  const x={id:s("email").toLowerCase(),firstName:s("firstName"),lastName:s("lastName"),fatherName:s("fatherName"),motherName:s("motherName"),village:s("village"),phone:s("phone"),email:s("email").toLowerCase(),bkash:s("bkash"),dob:s("dob"),nid:s("nid"),status:"pending",createdAt:ts()};
- try{await setDoc(D("applications/"+x.id),x)}catch(e){throw new Error("DUP")}return{ok:true}};
+ try{await setDoc(D("applications/"+x.id),x)}catch(e){console.error("apply failed",e);const er=new Error("DUP");er.code=e&&e.code||String(e&&e.message||e).slice(0,60);throw er}return{ok:true}};
 H.reviewApplication=async d=>{staff();const a=(await rows0("applications")).find(x=>x.id===d.id);need(a&&a.status==="pending","Not pending");const b=writeBatch(db);
  if(d.action==="reject"){b.update(D("applications/"+d.id),{status:"rejected",reviewedBy:uid()});aud(b,"APPLICATION_REJECTED",d.id,"pending","rejected")}
  else{const p=doc(collection(db,"proposals")),t="New member application: "+a.firstName+" "+a.lastName+" ("+d.id.slice(0,6)+")";

@@ -307,7 +307,7 @@ $("#apgo").onclick=function(){var g=function(x){return $("#ap_"+x).value.trim()}
  if(!/^01[3-9][0-9]{8}$/.test(p.phone)||(p.bkash&&!/^01[3-9][0-9]{8}$/.test(p.bkash))){m.textContent=d.apPhone;return}
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(p.email)){m.textContent=d.apMail;return}
  if(SA.mode!="firebase"){m.textContent=d.eCfg;return}
- SA.call("submitApplication",p).then(function(){m.textContent=d.apOk;["fn","ln","fa","mo","dob","nid","vi","ph","em","bk"].forEach(function(k){$("#ap_"+k).value=""})}).catch(function(x){m.textContent=x.message=="DUP"?d.apDup:d.apErr})};
+ SA.call("submitApplication",p).then(function(){m.textContent=d.apOk;["fn","ln","fa","mo","dob","nid","vi","ph","em","bk"].forEach(function(k){$("#ap_"+k).value=""})}).catch(function(x){m.textContent=(x.message=="DUP"?d.apDup:d.apErr)+(x.code?" ["+x.code+"]":"")})};
 $("#mb").onclick=function(e){e.stopPropagation();var o=$("#nav").classList.toggle("open");this.setAttribute("aria-expanded",o)};
 document.addEventListener("click",function(){$("#nav").classList.remove("open")});
 var PG={};
