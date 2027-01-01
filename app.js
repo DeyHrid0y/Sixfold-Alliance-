@@ -1,36 +1,36 @@
-var D={bn:{nHome:"হোম",nAbout:"আমাদের কথা",nMem:"সদস্যবৃন্দ",nAct:"কার্যক্রম",nFin:"আর্থিক স্বচ্ছতা",nCons:"গঠনতন্ত্র",nCont:"যোগাযোগ",login:"লগইন",
+var D={bn:{nAbout:"আমাদের কথা",nAct:"কার্যক্রম",nCons:"গঠনতন্ত্র",nCont:"যোগাযোগ",login:"লগইন",
 motto:"পারস্পরিক সহযোগিতা • সঞ্চয় • সম্মিলিত উন্নয়ন",explore:"আরও জানুন",mlogin:"সদস্য লগইন",
-sMem:"প্রতিষ্ঠাতা সদস্য",sMon:"মাসিক চাঁদা",sSplit:"ব্যক্তিগত / যৌথ তহবিল",sJoin:"ভর্তি ফি",
+
 aboutS:"ছয় বন্ধুর একটি সংগঠন, যেখানে আমরা একসাথে সঞ্চয় করি, একে অপরের বিপদে পাশে দাঁড়াই এবং সবাই মিলে এগিয়ে যাই।",
 mission:"আমাদের মিশন",missionT:"নিয়মিত সঞ্চয় ও স্বচ্ছ হিসাবের মাধ্যমে সদস্যদের আর্থিক নিরাপত্তা নিশ্চিত করা।",
 vision:"আমাদের ভিশন",visionT:"একটি বিশ্বস্ত, স্বচ্ছ ও সহযোগিতাপূর্ণ বন্ধুত্বের সংগঠন গড়ে তোলা।",
 obj:"উদ্দেশ্য",o1:"মাসিক সঞ্চয়ের অভ্যাস গড়া",o2:"যৌথ তহবিল দিয়ে জরুরি সহায়তা",o3:"সব সিদ্ধান্তে সদস্যদের অংশগ্রহণ",
-privacy:"ব্যক্তিগত আর্থিক হিসাব ও ফোন নম্বর শুধু লগইন করা সদস্যরা দেখতে পারবেন।",
+
 a1:"মাসিক সভা",a1t:"প্রতি মাসে হিসাব ও সিদ্ধান্ত নিয়ে আলোচনা।",a2:"সহায়তা কার্যক্রম",a2t:"সদস্যের জরুরি প্রয়োজনে ভোটের ভিত্তিতে সহায়তা।",a3:"সামাজিক উদ্যোগ",a3t:"যৌথ তহবিলের অংশ দিয়ে সমাজের জন্য কাজ।",
-finT:"অনুমোদিত সামগ্রিক আর্থিক চিত্র (ব্যক্তিগত হিসাব নয়)।",fPers:"ব্যক্তিগত হিসাব (সম্মিলিত)",fCom:"যৌথ তহবিল",fTot:"মোট জমা",fExp:"মোট খরচ",fLoan:"বকেয়া ঋণ",
+
 
 rules:"সিদ্ধান্তের নিয়ম",dec:"সিদ্ধান্ত",req:"প্রয়োজনীয় সমর্থন",d1:"সাধারণ সিদ্ধান্ত",d2:"গঠনতন্ত্র সংশোধন",d3:"নতুন সদস্য",d4:"সংগঠন বিলুপ্তি",d5:"সদস্যকে সহায়তা (সংশ্লিষ্ট সদস্য বাদে)",
 
 pass:"পাসওয়ার্ড",
-logout:"লগআউট",pBal:"ব্যক্তিগত ব্যালেন্স",pPaid:"পরিশোধিত মাস",pPend:"বাকি পেমেন্ট",
-recent:"সাম্প্রতিক লেনদেন",date:"তারিখ",type:"ধরন",amt:"পরিমাণ",st:"অবস্থা",tJoin:"ভর্তি ফি",tMon:"নভেম্বরের চাঁদা",
+
+date:"তারিখ",type:"ধরন",amt:"পরিমাণ",st:"অবস্থা",
 forgot:"পাসওয়ার্ড ভুলে গেছেন?",eCfg:"সিস্টেম এখনো সংযুক্ত নয় (Firebase config নেই)।",apply:"সদস্য আবেদন",fn:"প্রথম নাম",ln:"শেষ নাম",fa:"পিতার নাম",mo:"মাতার নাম",dob:"জন্ম তারিখ",nid:"NID নম্বর (জাতীয় পরিচয়পত্র)",apNid:"NID নম্বর ১০, ১৩ বা ১৭ সংখ্যার হতে হবে।",apDob:"সঠিক জন্ম তারিখ দিন।",vi:"গ্রাম",ph:"ফোন নম্বর",em:"ইমেইল",bk:"বিকাশ নম্বর (ঐচ্ছিক)",submitApp:"আবেদন জমা দিন",apNote:"আবেদন সদস্যদের ভোটে যাবে; নতুন সদস্যের জন্য ৬ জনের সর্বসম্মতি লাগে। অনুমোদন হলে আপনাকে জানানো হবে।",apOk:"আবেদন জমা হয়েছে।",apReq:"ঐচ্ছিক ছাড়া সব ঘর পূরণ করুন।",apPhone:"ফোন নম্বর সঠিক নয় (01XXXXXXXXX)।",apMail:"ইমেইল সঠিক নয়।",apDup:"এই ইমেইল দিয়ে আগেই আবেদন বা অ্যাকাউন্ট আছে।",apErr:"জমা দেওয়া যায়নি, একটু পরে আবার চেষ্টা করুন।",eAuth:"ইমেইল বা পাসওয়ার্ড ভুল।",eInact:"এই অ্যাকাউন্ট সক্রিয় নয়।",eReset:"ইমেইল সঠিক হলে রিসেট লিংক পাঠানো হয়েছে।",eMail:"আগে ইমেইল লিখুন।"},
-en:{nHome:"Home",nAbout:"About",nMem:"Members",nAct:"Activities",nFin:"Transparency",nCons:"Constitution",nCont:"Contact",login:"Login",
+en:{nAbout:"About",nAct:"Activities",nCons:"Constitution",nCont:"Contact",login:"Login",
 motto:"Mutual support • Savings • Shared growth",explore:"Explore more",mlogin:"Member login",
-sMem:"Founder members",sMon:"Monthly contribution",sSplit:"Personal / common fund",sJoin:"Joining fee",
+
 aboutS:"An organization of six friends who save together, stand by each other in need, and grow as one.",
 mission:"Our mission",missionT:"To secure members’ financial wellbeing through regular savings and transparent accounts.",
 vision:"Our vision",visionT:"To build a trusted, transparent and cooperative circle of friends.",
 obj:"Objectives",o1:"Build a monthly saving habit",o2:"Emergency support from the common fund",o3:"Every member takes part in decisions",
-privacy:"Personal financial records and phone numbers are visible only to logged-in members.",
+
 a1:"Monthly meeting",a1t:"Review accounts and decisions every month.",a2:"Member support",a2t:"Help for urgent needs, decided by vote.",a3:"Community work",a3t:"A share of the common fund goes to social causes.",
-finT:"Approved aggregate overview (no personal accounts).",fPers:"Personal accounts (combined)",fCom:"Common fund",fTot:"Total deposited",fExp:"Total expenses",fLoan:"Loans outstanding",
+
 
 rules:"Decision rules",dec:"Decision",req:"Required support",d1:"General decision",d2:"Constitution amendment",d3:"New member",d4:"Dissolution",d5:"Member support (excluding the member)",
 
 pass:"Password",
-logout:"Logout",pBal:"Personal balance",pPaid:"Paid months",pPend:"Pending payments",
-recent:"Recent transactions",date:"Date",type:"Type",amt:"Amount",st:"Status",tJoin:"Joining fee",tMon:"November contribution",
+
+date:"Date",type:"Type",amt:"Amount",st:"Status",
 forgot:"Forgot password?",eCfg:"The system is not connected yet (Firebase config missing).",apply:"Apply for membership",fn:"First name",ln:"Last name",fa:"Father’s name",mo:"Mother’s name",dob:"Date of birth",nid:"NID number (national ID)",apNid:"NID number must be 10, 13 or 17 digits.",apDob:"Enter a valid date of birth.",vi:"Village",ph:"Phone number",em:"Email",bk:"bKash number (optional)",submitApp:"Submit application",apNote:"Applications go to a member vote; new members need all 6 founders to agree. You will be informed of the result.",apOk:"Application submitted.",apReq:"Fill in all fields except the optional one.",apPhone:"Phone number is not valid (01XXXXXXXXX).",apMail:"Email is not valid.",apDup:"An application or account already exists for this email.",apErr:"Could not submit. Please try again shortly.",eAuth:"Wrong email or password.",eInact:"This account is not active.",eReset:"If the email is valid, a reset link has been sent.",eMail:"Enter your email first."}};
 var SA={mode:"off",ready:true,user:null},L="bn",$=function(s){return document.querySelector(s)};
 
